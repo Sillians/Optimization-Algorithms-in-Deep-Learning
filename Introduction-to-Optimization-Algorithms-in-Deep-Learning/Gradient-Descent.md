@@ -69,3 +69,22 @@ While gradient descent is a fundamental optimization algorithm, it has several c
 - **Convergence Issues:** Depending on the shape of the loss surface, gradient descent may converge slowly or oscillate around the minimum, especially in cases of steep and flat regions.
   
 - **Non-Convexity:** Many deep learning models have non-convex loss functions, making it challenging for gradient descent to find the global minimum. 
+
+
+
+
+**Code Breakdown (Linear model (bias + a + b) — gradient descent from scratch)**
+
+Ground truth: $\ y = 2a + 3$
+
+Input/feature: $X\in\mathbb{R}^{m\times p}$
+
+Parameter: $\theta\in\mathbb{R}^p$
+
+predictions: $\hat y = X\theta$
+
+Loss: $J(\theta) = \frac{1}{m}\sum_{i=1}^m (\hat y_i - y_i)^2$
+
+Gradient: $\nabla_\theta J (\theta_t)= \frac{2}{m} X^\top (X\theta - y)$.
+
+Update parameter: $\theta_{t+1} = \theta_t - \eta \nabla_\theta J(\theta_t)$

@@ -20,3 +20,6 @@ X = 2 * np.random.rand(100, 1)
 y_true = 2 * X + 3 + np.random.randn(100, 1) # adding some noise
 theta = gradient_descent(X, y_true)
 print("Estimated parameters (theta):", theta)
+
+
+
